@@ -1,0 +1,262 @@
+@food | A | APPLE | Joan G. Stark (jgs) | https://oldcompcz.github.io/jgs/joan_stark/food.html
+     __
+     \_}
+    .-./--.
+   /# ^^   \
+   |       |
+    \     /
+jgs  `"`"`
+
+@food | B | BANANAS | Joan G. Stark (jgs) | https://oldcompcz.github.io/jgs/joan_stark/food.html
+         _   
+       _ \'-_,#
+      _\'--','`|
+      \`---`  /
+jgs    `----'`
+
+@food | C | CHOCOLATE | Joan G. Stark (jgs) | https://oldcompcz.github.io/jgs/joan_stark/food.html
+       __ __ __ __ __
+     /__/__/__/__/__/|
+    /__/__/__/__/__/|/
+jgs |__'__'__'__'__|/
+
+@food | D | DONUT | Joan G. Stark (jgs) | https://oldcompcz.github.io/jgs/joan_stark/food.html
+     _.-------._
+   .'    ___    '.
+  /     (___)     \
+  |'._         _.'|
+  |   `'-----'`   |
+   \             /
+jgs '-.______..-'
+
+@food | E | EGGS | Joan G. Stark (jgs) | https://oldcompcz.github.io/jgs/joan_stark/food.html
+                  .-~-.
+                .'     '.
+               /         \
+       .-~-.  :           ;
+     .'     '.|           |
+    /         \           :
+   :           ; .-~""~-,/
+   |           /`        `'.
+   :          |             \
+    \         |             /
+     `.     .' \          .'
+jgs    `~~~`    '-.____.-'
+
+@food | F | BURGER | Joan G. Stark (jgs) | https://oldcompcz.github.io/jgs/joan_stark/food.html
+         _....----"""----...._
+      .-'  o    o    o    o   '-.
+     /  o    o    o         o    \
+    /     o      o   o     o    o \
+  _|   o   o    o      o  o     o  |_
+ / `''-----.................-----''` \
+ \___________________________________/
+   \~`-`.__.`-~`._.~`-`~.-~.__.~`-`/
+jgs \                             /
+     `-._______________________.-'
+
+@food | G | GRAPES | Joan G. Stark (jgs) | https://oldcompcz.github.io/jgs/joan_stark/food.html
+     __
+ __ {_/ 
+ \_}\\ _
+    _\(_)_
+   (_)_)(_)_
+  (_)(_)_)(_)
+   (_)(_))_)
+    (_(_(_)
+     (_)_)
+jgs   (_)
+
+@food | H | HOT DOG | Joan G. Stark (jgs) | https://oldcompcz.github.io/jgs/joan_stark/food.html
+         ______________
+      .-'              `-.
+     (____________________)
+      (                  )
+jgs  ( `----------------' )
+      `------------------'
+
+@food | I | ICE CREAM | Joan G. Stark (jgs) | https://oldcompcz.github.io/jgs/joan_stark/food.html
+    _.._
+  /`    `\
+ |        |
+ \._    _./
+ / `""""` \
+|          |
+\._      _./
+ \ `""""` /
+  \##    /
+   \### /
+jgs \##/
+     \/
+
+@food | J | JUICE | Joan G. Stark (jgs) | https://oldcompcz.github.io/jgs/joan_stark/food.html
+                __
+               /.-
+       ______ //
+      /______'/|
+      [       ]|
+      [ Grape ]|
+      [ Juice ]|
+      [  _\_  ]|
+      [  :::  ]|
+      [   :'  ]/
+jgs   '-------'
+
+@food | K | CHILI PEPPER | Joan G. Stark (jgs) | https://oldcompcz.github.io/jgs/joan_stark/food.html
+    /|
+ .-((--. 
+( '`^'; )
+`;#    |
+ \#    |
+  \#   \
+   '-.  )
+      \(
+       `
+
+@food | L | LOAF | Joan G. Stark (jgs) | https://oldcompcz.github.io/jgs/joan_stark/food.html
+      _   __    _   __
+     ( `^` ))  ( `^` ))
+     |     ||  |     ||
+     |     ||  |     ||
+jgs  '-----'`  '-----'`
+
+@food | M | MILK | Joan G. Stark (jgs) | https://oldcompcz.github.io/jgs/joan_stark/food.html
+      ____
+     [____]   ____
+      )__(   [____]
+     /    \   )__(
+    | .--. | /    \
+    | '--' || .--. |
+    |      || '--' |
+    |      ||      |
+    |      ||      |
+jgs '.____.'|      |
+            '.____.'
+
+@food | N | BOWL | Joan G. Stark (jgs) | https://oldcompcz.github.io/jgs/joan_stark/food.html
+  _..-------.._
+.' .-._.-._.-. '.
+\'--.._____..--'/
+ \             /
+  '._________.'
+
+@food | O | OREO | Joan G. Stark (jgs) | https://oldcompcz.github.io/jgs/joan_stark/food.html
+     _.:::::._
+   .:::'_|_':::.
+  /::' --|-- '::\
+ |:" .---"---. ':|
+ |: ( O R E O ) :|
+ |:: `-------' ::|
+  \:::.......:::/
+jgs':::::::::::'
+      `'"""'`
+
+@food | P | PIZZA | Joan G. Stark (jgs) | https://oldcompcz.github.io/jgs/joan_stark/food.html
+   __
+ // ""--.._
+||  (_)  _ "-._
+||    _ (_)    '-.
+||   (_)   __..-'
+ \\__..--""
+
+@food | Q | PRETZEL | Joan G. Stark (jgs) | https://oldcompcz.github.io/jgs/joan_stark/food.html
+       _   _
+      ( `X` )
+       \/ \/
+jgs     `-`
+
+@food | R | ROOT BEER | Joan G. Stark (jgs) | https://oldcompcz.github.io/jgs/joan_stark/food.html
+       .:.      .:.         .:.
+     _oOoOo   _oOoOo       oOoOo_
+    [_|||||  [_|||||       |||||_]
+      |||||    |||||       |||||
+jgs   ~~~~~    ~~~~~       ~~~~~
+
+@food | S | STRAWBERRY | Joan G. Stark (jgs) | https://oldcompcz.github.io/jgs/joan_stark/food.html
+       \VW/
+     .oOOOOo.
+     OOOOOOOO
+     'oOOOOo'
+      'oOOo'
+jgs    `"`
+
+@food | T | TEA | Joan G. Stark (jgs) | https://oldcompcz.github.io/jgs/joan_stark/food.html
+           ) (
+          (    ) 
+         ____(___
+      _|`--------`|
+     (C|          |__
+   /` `\          /  `\
+jgs\    `========`    /
+    `'--------------'`
+
+@food | U | CANDY | Joan G. Stark (jgs) | https://oldcompcz.github.io/jgs/joan_stark/food.html
+     ___      .-""-.      ___
+     \  "-.  /      \  .-"  /
+      > -=.\/        \/.=- <
+      > -='/\        /\'=- <
+     /__.-'  \      /  '-.__\
+jgs           '-..-'
+
+@food | V | CARROT | Joan G. Stark (jgs) | https://oldcompcz.github.io/jgs/joan_stark/food.html
+     \ .-'
+  '.; ;..'.-'_'
+ '-. \.;/ .'_.
+'- '.;;.'/ .-.
+ .-'-.\;,-'-.
+     _\|_
+    /  ' \
+    |`--`|
+    |'__.|
+    |    |
+    |-..-|
+    |    ;
+    ;'--'/
+jgs  \._/
+      \(
+       `
+
+@food | W | WATERMELON | Joan G. Stark (jgs) | https://oldcompcz.github.io/jgs/joan_stark/food.html
+   _____________
+  |\ , , , , , /|
+   \\ ` ' ` ' //
+    \'._____.'/
+jgs  `'-----'`
+
+@food | X | PIE | Joan G. Stark (jgs) | https://oldcompcz.github.io/jgs/joan_stark/food.html
+             (
+        (      )     )
+          )   (    (
+         (          `
+     .-""^"""^""^"""^""-.
+   (//\\//\\//\\//\\//\\//)
+    ~\^^^^^^^^^^^^^^^^^^/~
+jgs   `================`
+
+
+
+    .-~~^~~^~~^~~^~~^~~-.
+   (\//\\//\\//\\//\\//\\)
+    \^""^""^""^""^""^""^/
+jgs  `=================`
+
+@food | Y | WAFFLE | Joan G. Stark (jgs) | https://oldcompcz.github.io/jgs/joan_stark/food.html
+       _.-------._
+     .' _|_|_|_|_ '.
+    / _|_|_|_|_|_|_ \
+   | |_|_|_|_|_|_|_| |
+   |_|_|_|_|_|_|_|_|_|
+   | |_|_|_|_|_|_|_| |
+   | |_|_|_|_|_|_|_| |
+    \ -|_|_|_|_|_|- /
+     '. -|_|_|_|- .'
+jgs    `---------`
+
+@food | Z | PUMPKIN | Joan G. Stark (jgs) | https://oldcompcz.github.io/jgs/joan_stark/food.html
+          /\
+       .--) )--.
+     /`./`""` \.`\ 
+    |  | : |:  |. |
+    \  |  .|.  |  /
+jgs  '._\__:__/_.'
+
