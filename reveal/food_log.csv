@@ -1,0 +1,51 @@
+date,day,meal,what I ate,how much,sodium (mg),protein (g),fiber (g),calcium (mg),vit C (mg),notes
+12/7,MON,breakfast,nothing,,,,,,,
+12/7,MON,lunch,"burger with lettuce, tomato and cheese (no bun, no sauce)",1,600,24,0.5,260,4,"estimate, guessed 1/4 lb patty and 1 slice of cheese"
+12/7,MON,lunch,clam chowder,200 g,750,8,1,140,3,estimate
+12/7,MON,dinner,fries,1 medium,290,4,3,15,6,"estimate, guessed medium size"
+12/7,MON,dinner,strawberry ice cream,2 scoops,80,4,1,160,10,"estimate, guessed 2 scoops"
+12/7,MON,dinner,cheese pizza,1 slice,640,12,2.5,190,1,estimate
+12/7,MON,snack,kinder bueno,2 bars,40,4,1,92,0,from the kinder label
+12/7,MON,snack,iced latte,1 (16 oz),115,8,0,280,0,"estimate, guessed 16 oz with 2% milk"
+12/7,MON,snack,smoodi smoothie,1 cup,20,0.5,4,40,63,from the label (protein says less than 1 g)
+12/8,TUE,breakfast,nothing,,,,,,,
+12/8,TUE,lunch,mozzarella sticks,4 sticks,870,16,1,370,0,
+12/8,TUE,lunch,smoodi smoothie,1 cup,20,0.5,4,40,63,from the label
+12/8,TUE,dinner,smoodi smoothie,1 cup,20,0.5,4,40,63,from the label
+12/8,TUE,dinner,"burrito bowl (beef, rice, lettuce, salsa, guacamole, sour cream)",1 bowl,1630,29,10,130,30,"estimate from chipotle numbers, steak as the beef"
+12/8,TUE,snack,kinder bueno,2 bars,40,4,1,92,0,from the kinder label
+12/8,TUE,snack,2% milk,2 cups,230,16,0,586,0,estimate
+12/9,WED,breakfast,"greek yogurt, plain, no sugar",1 cup,80,23,0,250,0,"estimate, guessed 8 oz nonfat"
+12/9,WED,lunch,chicken noodle soup,1 bowl,1350,10,1,40,0,
+12/9,WED,lunch,smoodi smoothie,1 cup,20,0.5,4,40,63,from the label
+12/9,WED,snack,apple cider (trader joe's),1 cup,10,0,0,0,2,"estimate, assumed no added vitamin C"
+12/9,WED,snack,lay's sour cream & onion chips,1 oz,200,2,1,20,5,from the lay's label
+12/9,WED,dinner,"salmon sushi (salmon, rice, avocado, seaweed)",1 box (290 cal),450,12,3,25,4,"estimate, soy sauce not counted"
+12/10,THU,breakfast,nothing,,,,,,,
+12/10,THU,lunch,waffles,about 1 big waffle (7 in),380,6,1,190,0,estimate
+12/10,THU,lunch,"ice cream, 2 vanilla + 2 chocolate",4 scoops,200,10,2.5,310,1,"estimate, guessed 1/2 cup per scoop"
+12/10,THU,lunch,cocoa puffs on top,about 1/2 cup,65,1,1,65,4,"from the cocoa puffs label, guessed 1/2 cup"
+12/10,THU,dinner,cheese pizza,1 slice,640,12,2.5,190,1,
+12/10,THU,snack,strawberry milk,1 can (265 ml),120,2,0,70,0,from the can label (no vitamin C listed)
+12/10,THU,snack,kinder bueno,4 bars,80,8,2,184,0,from the kinder label
+12/11,FRI,breakfast,nothing,,,,,,,
+12/11,FRI,lunch,nothing,,,,,,,
+12/11,FRI,dinner,popeyes ghost pepper wings,6 pieces,1420,45,2,30,0,"popeyes numbers for 6 pieces, calcium is a guess, ranch not counted"
+12/11,FRI,dinner,popeyes mashed potatoes with cajun gravy,family size (large),1770,9,3,60,6,
+12/11,FRI,dinner,diet coke,1 drink,40,0,0,0,0,
+12/11,FRI,snack,smoodi smoothie,1 cup,20,0.5,4,40,63,from the label
+12/12,SAT,breakfast,nothing,,,,,,,
+12/12,SAT,lunch,beef patty with lettuce and tomato,1,300,20,0.5,15,4,
+12/12,SAT,lunch,mozzarella sticks,4 sticks,870,16,1,370,0,"estimate, same as tuesday"
+12/12,SAT,lunch,smoodi smoothie,1 cup,20,0.5,4,40,63,from the label
+12/12,SAT,dinner,smoodi smoothie,1 cup,20,0.5,4,40,63,from the label
+12/12,SAT,dinner,ten one passion fruit tea,1 cup,30,0,0.5,10,5,
+12/12,SAT,dinner,"麻辣烫 stir fry (rice cake x10, beef 200 g, 4 small shiitake, kelp, quail egg x8)",1 bowl,2500,55,4,160,3,
+12/12,SAT,dinner,麻酱 sesame sauce,1 big cup,500,7,2.5,400,0,"rough guess, sesame paste has a lot of calcium"
+12/13,SUN,breakfast,nothing,,,,,,,
+12/13,SUN,lunch,nothing,,,,,,,
+12/13,SUN,dinner,"den den fried chicken, soy sauce",6 pieces,900,36,0,30,0,
+12/13,SUN,dinner,bulgogi beef and fried rice,1 plate,1400,37,2.5,65,3,
+12/13,SUN,dinner,kimchi,small side,400,1,1.5,25,8,
+12/13,SUN,snack,smoodi smoothie,2 cups,40,1,8,80,126,from the label
+12/13,SUN,snack,kinder bueno,2 bars,40,4,1,92,0,from the kinder label
